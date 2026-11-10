@@ -11,6 +11,10 @@ The purpose of this tool is to provide an interactive, terminal-based viewer for
 An automated compilation and installation script is provided in [`install.sh`](./install.sh):
 
 ```bash
+# install necessary modules and libraries
+# use the classic virtual environment, since curses won't generally work with poetry
+pip install -r requirements.txt
+
 # Enable execution bit for the installation script
 chmod +x install.sh
 
