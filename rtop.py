@@ -19,15 +19,6 @@ from src.utils.theme import load_theme, Theme
 parser = build_parser()
 _args = parser.parse_args(argv[1:])
 
-
-class SpecialChar:
-    """Special characters marked by their names"""
-
-    FULL_BLOCK_SOLID = chr(0x2588)
-    FULL_BLOCK_SHADE = chr(0x2591)
-    CENTRE_DOT = chr(0x25E6)
-
-
 MIN_LINES = 12
 MIN_COLS = 50
 
@@ -207,8 +198,7 @@ class APIExplorer:
             curses.nl()
             curses.endwin()
 
-
-def entry_point():
+if __name__ == "__main__":
     """CLI entry point for rtop executable."""
     fd = stdin.fileno()
     saved = termios.tcgetattr(fd)
@@ -217,7 +207,3 @@ def entry_point():
         f.main()
     finally:
         termios.tcsetattr(fd, termios.TCSADRAIN, saved)
-
-
-if __name__ == "__main__":
-    entry_point()

@@ -43,28 +43,28 @@ rtop (-u URL | -f FILE) [-s {route,method}] [-c COLUMNS ...] [-i INTERVAL] [-t T
 
 ### Options
 
-- `-u URL`, `--url URL`  
+- `-u URL`, `--url URL`
   Base URL for fetching the OpenAPI specification. The tool automatically resolves and queries `/openapi.json`.
 
-- `-f FILE`, `--file FILE`  
+- `-f FILE`, `--file FILE`
   Path to a local OpenAPI specification file (supports both JSON and YAML formats).
 
-- `-s {route,method}`, `--sort {route,method}`  
+- `-s {route,method}`, `--sort {route,method}`
   Sort listed routes either by path (`route`, default) or HTTP verb (`method`).
 
-- `-c COLUMNS ...`, `--columns COLUMNS ...`  
+- `-c COLUMNS ...`, `--columns COLUMNS ...`
   Custom list of columns to display in the main route explorer table. `Route` is primary and cannot be exempted. Available columns/aliases: `route` (`path`), `method` (`verb`), `summary` (`desc`), `opid` (`operationid`), `tags` (`tag`), `deprecated`. Default: `Route Method Summary`.
 
-- `-i INTERVAL`, `--interval INTERVAL`  
+- `-i INTERVAL`, `--interval INTERVAL`
   Polling interval in seconds (default: `60.0`) to periodically re-fetch and live-update the OpenAPI documentation in the background when loading from a URL.
 
-- `-t THEME`, `--theme THEME`  
+- `-t THEME`, `--theme THEME`
   Path to a theme file (e.g. `theme.yaml`, `theme.json`) or a theme name.
 
-- `--version`  
+- `--version`
   Display the application version.
 
-- `-h`, `--help`  
+- `-h`, `--help`
   Show the help message and exit.
 
 ### Keybindings & Controls
@@ -76,7 +76,7 @@ rtop (-u URL | -f FILE) [-s {route,method}] [-c COLUMNS ...] [-i INTERVAL] [-t T
 
 ## Themes Configuration
 
-Themes customize colors and text styling for the interface. You can copy the template at [`themes/template.yaml`](file:///home/datura/Desktop/.tmp/rtop/themes/template.yaml) to create custom themes.
+Themes customize colors and text styling for the interface. You can copy the template at [`themes/template.yaml`](rtop/themes/template.yaml) to create custom themes.
 
 ### Theme Discovery & Resolution Order
 
